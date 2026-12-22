@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite them as below."
+type: software
+title: "Code and data: short-term rain-rate forecasting with machine learning for proactive 120/26 GHz link switching"
+version: 1.0.0
+date-released: 2026-12-22
+license: MIT
+abstract: >-
+  Python code, input data and results that reproduce the manuscript "Short-term rain-rate forecasting with
+  machine learning for proactive 120/26 GHz link switching: benchmarking against the Bayes-optimal limit".
+  The code synthesises 20-year 1-min rain-rate series for Kuala Lumpur from ITU-R P.837-7 and P.1853-2, trains
+  and tests six forecasters, computes the Bayes-optimal forecast, simulates a dual-band switching controller
+  and repeats the check on open 1-min rain records from five tropical sites.
+keywords:
+  - rain rate forecasting
+  - machine learning
+  - rain attenuation
+  - millimetre wave
+  - dual-band link
+  - tropical climate
+authors:
+  - given-names: Sawsan Ali
+    family-names: Saad
+    affiliation: "University of Ha'il"
+  - given-names: Ibraheem
+    family-names: Shayea
+    affiliation: "Istanbul Technical University"
+  - given-names: Aibek B.
+    family-names: Zhenissov
+    affiliation: "Abylkas Saginov Karaganda Technical University"
+  - given-names: Alaa
+    family-names: Dafhalla
+    affiliation: "University of Ha'il"
+  - given-names: Nada
+    family-names: Sid Ahmed
+    affiliation: "University of Ha'il"

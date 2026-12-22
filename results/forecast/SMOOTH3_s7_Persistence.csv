@@ -1,0 +1,3 @@
+case,seed,h_min,model,n_train,n_val,n_test,rmse,mae,bias,r2,rmse_heavy,n_heavy,rmse_A26_dB,rmse_A120_dB,mae_A120_dB,fit_s,iters
+SMOOTH3,7,2,Persistence,401863,88919,92280,3.20436,1.4128,0.05721,0.93455,11.69383,5054,0.79882,1.75115,1.24457,0.0,
+SMOOTH3,7,5,Persistence,401863,88919,92280,6.47216,2.79638,0.22843,0.73511,23.32093,5054,1.61341,3.4075,2.41331,0.0,

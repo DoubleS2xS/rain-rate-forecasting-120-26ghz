@@ -1,0 +1,3 @@
+case,seed,h_min,model,n_train,n_val,n_test,rmse,mae,bias,r2,rmse_heavy,n_heavy,rmse_A26_dB,rmse_A120_dB,mae_A120_dB,fit_s,iters
+S2_T5,0,2,Persistence,380414,74650,89391,1.80809,0.90044,0.02461,0.97929,5.87949,5854,0.46681,1.08288,0.7897,0.0,
+S2_T5,0,5,Persistence,380414,74650,89388,3.9978,1.95334,0.10233,0.89928,12.9838,5854,1.02726,2.26938,1.67271,0.0,

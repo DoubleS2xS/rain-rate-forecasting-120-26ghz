@@ -1,0 +1,16 @@
+# ITU-R P.837-7 monthly rain-rate parameters, Kuala Lumpur (3.139 N, 101.687 E)
+# P0 = probability of rain in the month (%), rii = lognormal scale (mm/h), Annex 1 eqs (1)-(2)
+# *_itur : from the P.837-7 digital maps with ITU-Rpy 0.4.0 (MT = monthly total rainfall, t = P.1510 mean temperature)
+month,P0_itur,rii_itur,MT_mm,t_C
+January,3.54529,5.81662,153.42,25.966
+February,3.65275,6.08596,150.72,26.478
+March,4.78866,6.25900,222.99,26.796
+April,5.78266,6.36029,264.81,26.978
+May,4.43751,6.44593,212.81,27.129
+June,2.84013,6.36461,130.15,26.985
+July,3.10245,6.10322,140.88,26.510
+August,3.54390,6.02880,158.96,26.371
+September,4.58008,5.97975,197.19,26.279
+October,6.08642,5.95629,269.72,26.234
+November,6.75721,5.84100,284.18,26.013
+December,5.55535,5.73788,237.16,25.811
